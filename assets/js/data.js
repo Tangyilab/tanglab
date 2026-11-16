@@ -632,6 +632,17 @@ window.DATA = {
       "name_zh": "姜楚珩"
     },
     {
+      "name": "Qingyang Li",
+      "section": "Research Assistant",
+      "email": "ql2372@columbia.edu",
+      "photo": "qingyang-li.jpeg",
+      "source_file": "26.11.10/Tanglab Website_QL.docx",
+      "experience_en": "Icahn School of Medicine at Mount Sinai, Department of Genetics and Genomic Sciences",
+      "experience_zh": "西奈山伊坎医学院，遗传学与基因组科学系",
+      "name_en": "Qingyang Li",
+      "name_zh": "Qingyang Li"
+    },
+    {
       "name": "Zai-Han Li",
       "section": "Postdoc",
       "email": "lizaihann@outlook.com",
