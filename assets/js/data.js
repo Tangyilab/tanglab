@@ -640,7 +640,7 @@ window.DATA = {
       "experience_en": "Icahn School of Medicine at Mount Sinai, Department of Genetics and Genomic Sciences",
       "experience_zh": "西奈山伊坎医学院，遗传学与基因组科学系",
       "name_en": "Qingyang Li",
-      "name_zh": "Qingyang Li"
+      "name_zh": "李清扬"
     },
     {
       "name": "Zai-Han Li",
