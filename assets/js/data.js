@@ -3317,7 +3317,10 @@ window.DATA = {
       ],
       "journal": "Lancet Public Health. 2020;5(12):e661-e671.",
       "featured": true,
-      "featured_rank": 9
+      "featured_rank": 9,
+      "corresponding_positions": [
+        41
+      ]
     },
     {
       "citation": "Jia L, Xu H, Chen S, Wang X, Yang J, Gong M, Wei C, Tang Y, Qu Q, Chu L, Shen L, Zhou C, Wang Q, Zhao T, Zhou A, Li Y, Li F, Li Y, Jin H, Qin Q, Jiao H, Li Y, Zhang H, Lyu D, Shi Y, Song Y, Jia J. The APOE ε4 exerts differential effects on familial and other subtypes of Alzheimer's disease. Alzheimers Dement. 2020. doi: 10.1002/alz.12153.",
@@ -3426,7 +3429,10 @@ window.DATA = {
       ],
       "journal": "Alzheimers Dement (N Y). 2020 Apr 7;6(1):e12005.",
       "featured": true,
-      "featured_rank": 10
+      "featured_rank": 10,
+      "corresponding_positions": [
+        13
+      ]
     },
     {
       "citation": "Xie B, Shi X, Xing Y, Tang Y. Association between atherosclerosis and Alzheimer's disease: A systematic review and meta-analysis. Brain Behav. 2020;10(4):e01601.",
@@ -3546,7 +3552,10 @@ window.DATA = {
       ],
       "journal": "Lancet Neurol. 2020 Jan;19(1):81-92.",
       "featured": true,
-      "featured_rank": 11
+      "featured_rank": 11,
+      "corresponding_positions": [
+        20
+      ]
     },
     {
       "citation": "Wang H, Fan Z, Shi C, Xiong L, Zhang H, Li T, Sun Y, Guo Q, Tian Y, Qu Q, Zhang N, Cheng Z, Wu L, Wu D, Han Z, Tian J, Xie H, Tan S, Gao J, Luo B, Pan X, Peng G, Qin B, Tang Y, Wang K, Wang T, Zhang J, Zhao Q, Gauthier S, Yu X. Consensus statement on the neurocognitive outcomes for early detection of mild cognitive impairment and Alzheimer dementia from the Chinese Neuropsychological Normative (CN-NORM) Project. Journal of global health. 2019; 9(2): 020320",
