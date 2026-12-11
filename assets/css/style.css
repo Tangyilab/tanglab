@@ -144,6 +144,7 @@ h3{color:var(--blue-d);font-size:20px;margin:26px 0 12px;}
 .pub{padding:14px 0;border-bottom:1px solid var(--line);font-size:14.8px;line-height:1.7;}
 .pub b{color:var(--blue-d);}
 .pub .pub-title{font-weight:600;color:var(--ink);}
+.pub cite{font-style:italic;font-weight:600;}
 .pub .links{margin-top:4px;}
 .pub .links a{font-size:13px;margin-right:12px;}
 

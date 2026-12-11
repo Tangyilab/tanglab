@@ -247,7 +247,10 @@ function fmtCitation(p) {
   if (p.authors && p.authors.length) {
     const authors = p.authors.map(n => /^Tang Y/i.test(n) ? `<b>${esc(n)}</b>` : esc(n)).join(", ");
     const title = esc((p.title || "").replace(/\.$/, ""));
-    const journal = esc(p.journal || "");
+    // The journal field also contains the publication date and citation details.
+    const journal = esc(p.journal || "").replace(
+      /^(.+?)(?=\.\s+(?:\d{4}\b|Published online\b)|$)/i, "<cite>$1</cite>"
+    );
     return `${authors}. <span class="pub-title">${title}.</span> ${journal}`;
   }
   return esc(p.citation).replace(/(Tang Y)\b/g, "<b>$1</b>");
@@ -261,7 +264,7 @@ function renderPublications() {
   box.innerHTML = featured.map(p => {
     const links = [];
     if (p.pmid) links.push(`<a href="https://pubmed.ncbi.nlm.nih.gov/${esc(p.pmid)}/" target="_blank" rel="noopener">PubMed</a>`);
-    if (p.doi) links.push(`<a href="https://doi.org/${encodeURIComponent(p.doi)}" target="_blank" rel="noopener">DOI</a>`);
+    if (p.doi) links.push(`<a href="https://doi.org/${p.doi.split("/").map(encodeURIComponent).join("/")}" target="_blank" rel="noopener">DOI</a>`);
     return `<div class="pub">${fmtCitation(p)}${links.length ? `<div class="links">${links.join("")}</div>` : ""}</div>`;
   }).join("");
 }
