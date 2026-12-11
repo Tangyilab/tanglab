@@ -32,7 +32,17 @@
     ],
     "journal": "Mol Neurodegener. 2026 Nov 13.",
     "featured": true,
-    "featured_rank": 0
+    "featured_rank": 0,
+    "co_first_positions": [
+      1,
+      2,
+      3
+    ],
+    "co_corresponding_positions": [
+      21,
+      22,
+      23
+    ]
   },
   {
     "citation": "Zhang T, He M, Wang Y, et al. Lipidomics reveals TREM2-associated dysregulation of plasma lipid metabolism in Alzheimer's disease. J Alzheimers Dis. 2026 May 25.",
@@ -209,7 +219,11 @@
     ],
     "journal": "J Neurosci. 2026 Mar 4;46(9):e1251252026.",
     "featured": true,
-    "featured_rank": 1
+    "featured_rank": 1,
+    "co_corresponding_positions": [
+      4,
+      5
+    ]
   },
   {
     "citation": "Li A, Xing Y, Xie S, et al. Simulated default mode network electric fields are associated with cognitive response to transcranial alternating current stimulation in mild Alzheimer's disease. Brain Stimul. 2026 Mar-Apr;19(2):103056.",
@@ -275,7 +289,15 @@
     ],
     "journal": "Alzheimers Dement. 2026 Jan;22(1):e71084.",
     "featured": true,
-    "featured_rank": 2
+    "featured_rank": 2,
+    "co_first_positions": [
+      1,
+      2
+    ],
+    "co_corresponding_positions": [
+      7,
+      8
+    ]
   },
   {
     "citation": "Zhao B, Geng C, Zhou S, et al. Inflammation as a mediator of air pollution's role in Alzheimer's disease and related dementias. J Alzheimers Dis. 2026 Feb;109(4):1649-1662.",
@@ -356,7 +378,24 @@
     ],
     "journal": "Cell. 2026 Jan 22;189(2):640-658.e22.",
     "featured": true,
-    "featured_rank": 3
+    "featured_rank": 3,
+    "co_first_positions": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "co_corresponding_positions": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ]
   },
   {
     "citation": "Zhao B, Zhou S, Wei T, et al. Lost in Space and Thought: Navigating the Cognitive Map in Alzheimer's Disease. Neurosci Bull. 2026 Mar;42(3):697-711.",
@@ -930,7 +969,11 @@
     ],
     "journal": "Radiology. 2025 Jun;315(3):e241463.",
     "featured": true,
-    "featured_rank": 4
+    "featured_rank": 4,
+    "co_first_positions": [
+      1,
+      2
+    ]
   },
   {
     "citation": "Zang GY, Rao K, Wu J, et al. Digital Therapeutics for Cognitive Impairment: Exploring Innovations, Challenges, and Future Prospects. J Med Internet Res. 2025 Jun 12;27:e73689.",
@@ -1373,7 +1416,15 @@
     ],
     "journal": "Alzheimers Dement. 2024 Sep 23. doi: 10.1002/alz.14254. Epub ahead of print. PMID: 39312279.",
     "featured": true,
-    "featured_rank": 5
+    "featured_rank": 5,
+    "co_first_positions": [
+      1,
+      2
+    ],
+    "co_corresponding_positions": [
+      4,
+      5
+    ]
   },
   {
     "citation": "Wang T, Yan S, Shan Y, et al. Altered Neuronal Activity Patterns of the Prefrontal Cortex in Alzheimer's Disease After Transcranial Alternating Current Stimulation: A Resting-State fMRI Study. J Alzheimers Dis. 2024;101(3):901-912.",
@@ -1911,7 +1962,17 @@
     ],
     "journal": "Alzheimers Dement. 2023 Aug;19(8):3327-3338. doi: 10.1002/alz.12971",
     "featured": true,
-    "featured_rank": 6
+    "featured_rank": 6,
+    "co_first_positions": [
+      1,
+      2,
+      3
+    ],
+    "co_corresponding_positions": [
+      13,
+      14,
+      15
+    ]
   },
   {
     "citation": "Qin Q, Wang M, Li H, Xu ZD, Tang Y. Editorial: The role of microglia in the pathogenesis of neurodegenerative diseases. Front Aging Neurosci. 2023 Jan 6:14:1105896. doi: 10.3389/fnagi.2022.1105896.",
@@ -2097,7 +2158,11 @@
     ],
     "journal": "Mol Neurodegener. 2022 Jun 3;17(1):40. doi: 10.1186/s13024-022-00542-y.",
     "featured": true,
-    "featured_rank": 7
+    "featured_rank": 7,
+    "co_first_positions": [
+      1,
+      2
+    ]
   },
   {
     "citation": "Wang YY, Deng YS, Dai SK, Mi TW, Li RY, Liu PP, Liu C, HeBD, He XC, Du HZ, Yang HC, Tang Y, Liu CM, Teng ZQ. Loss of microglial EED impairs synapse density, learning and memory. Mol Psychiatry. 2022 Jul; 27(7):2999-3009. doi: 10.1038/s41380-022-01576-w.",
@@ -2124,7 +2189,12 @@
     ],
     "journal": "Mol Psychiatry. 2022 Jul;27(7):2999-3009.",
     "featured": true,
-    "featured_rank": 8
+    "featured_rank": 8,
+    "co_corresponding_positions": [
+      12,
+      13,
+      14
+    ]
   },
   {
     "citation": "Wei T, Guo Z, Wang Z, Li C, Zhu W, Zheng Y, Yin Y, Mi Y, Xia X, Hou H, Tang Y. Five Major Psychiatric Disorders and Alzheimer's Disease: A Bidirectional Mendelian Randomization Study. J Alzheimers Dis. 2022 Mar 31. doi: 10.3233/JAD-220010.",
@@ -2266,7 +2336,16 @@
     ],
     "journal": "Alzheimers Dement. 2022 Jun;18(6):1085-1099.",
     "featured": true,
-    "featured_rank": 9
+    "featured_rank": 9,
+    "co_first_positions": [
+      1,
+      2
+    ],
+    "co_corresponding_positions": [
+      13,
+      14,
+      15
+    ]
   },
   {
     "citation": "Wang Z, Zhu W, Xing Y, Jia J, Tang Y. B vitamins and prevention of cognitive decline and incident dementia: a systematic review and meta-analysis. Nutr Rev. 2022 Mar 10;80(4):931-949.",

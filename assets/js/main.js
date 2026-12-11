@@ -48,6 +48,8 @@ const UI = {
     memberships: { en: "Professional Memberships &amp; Editorial Roles", zh: "学术兼职与编委职务" },
   },
   pub: {
+    coFirst: { en: "Co-first author", zh: "共同第一作者" },
+    coCorresponding: { en: "Co-corresponding author", zh: "共同通讯作者" },
     note: {
       en: 'Showing selected high-impact publications. For the complete and up-to-date list, please visit Prof. Tang\'s <a href="https://scholar.google.com/citations?hl=en&user=0eZyhbcAAAAJ" target="_blank" rel="noopener">Google Scholar</a> profile.',
       zh: '完整及最新论著列表，请访问唐毅教授的 <a href="https://scholar.google.com/citations?hl=en&user=0eZyhbcAAAAJ" target="_blank" rel="noopener">Google Scholar</a> 主页。'
@@ -245,7 +247,17 @@ function renderPeople() {
 /* ---------- PUBLICATIONS ---------- */
 function fmtCitation(p) {
   if (p.authors && p.authors.length) {
-    const authors = p.authors.map(n => /^Tang Y/i.test(n) ? `<b>${esc(n)}</b>` : esc(n)).join(", ");
+    const authors = p.authors.map((name, index) => {
+      const position = index + 1;
+      let author = /^Tang Y/i.test(name) ? `<b>${esc(name)}</b>` : esc(name);
+      if (p.co_first_positions?.includes(position)) {
+        author += `<sup title="${t(UI.pub.coFirst)}">†</sup>`;
+      }
+      if (p.co_corresponding_positions?.includes(position)) {
+        author += `<sup title="${t(UI.pub.coCorresponding)}">✉</sup>`;
+      }
+      return author;
+    }).join(", ");
     const title = esc((p.title || "").replace(/\.$/, ""));
     // The journal field also contains the publication date and citation details.
     const journal = esc(p.journal || "").replace(
@@ -267,6 +279,7 @@ function renderPublications() {
     if (p.doi) links.push(`<a href="https://doi.org/${p.doi.split("/").map(encodeURIComponent).join("/")}" target="_blank" rel="noopener">DOI</a>`);
     return `<div class="pub">${fmtCitation(p)}${links.length ? `<div class="links">${links.join("")}</div>` : ""}</div>`;
   }).join("");
+  $("#pub-legend").innerHTML = `<span>† ${t(UI.pub.coFirst)}</span><span>✉ ${t(UI.pub.coCorresponding)}</span>`;
 }
 
 /* ---------- JOIN ---------- */
