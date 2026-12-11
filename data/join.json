@@ -5,6 +5,11 @@
     {
       "role_en": "Postdoctoral Fellows",
       "role_zh": "博士后",
+      "announcement": {
+        "url": "https://mp.weixin.qq.com/s/CV7GNiW3KTtXYegjTFhjMA",
+        "title_en": "Joint postdoctoral openings with Yi Tang (CIBR) and Song-Hai Shi (Tsinghua University)",
+        "title_zh": "北京脑所唐毅实验室与清华大学时松海团队联合招聘博士后"
+      },
       "summary_en": "We welcome postdoctoral applicants with a background in neuroscience, molecular biology, bioinformatics, or clinical neurology to lead research on the mechanisms, early diagnosis, and intervention of Alzheimer's disease and cognitive disorders.",
       "summary_zh": "欢迎具有神经科学、分子生物学、生物信息学或临床神经病学背景的申请者加入，主导阿尔茨海默病及认知障碍的发病机制、早期诊断与干预研究。",
       "requirements_en": [

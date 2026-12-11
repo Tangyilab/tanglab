@@ -275,6 +275,7 @@ function renderJoin() {
        <h4>${esc(L(p, "role"))}</h4>
        <p style="color:var(--muted)">${esc(L(p, "summary"))}</p>
        <ul>${L(p, "requirements").map(r => `<li>${esc(r)}</li>`).join("")}</ul>
+       ${p.announcement ? `<p style="margin-top:12px"><a href="${esc(p.announcement.url)}" target="_blank" rel="noopener">${esc(L(p.announcement, "title"))}</a></p>` : ""}
      </div>`).join("");
   $("#join-extra").innerHTML =
     `<h3>${t(UI.join.benefits)}</h3>
