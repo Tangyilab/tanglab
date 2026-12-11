@@ -29,7 +29,12 @@ const UI = {
   footer: {
     tagline: { en: "Early diagnosis and intervention of Alzheimer's disease and vascular cognitive impairment.", zh: "阿尔茨海默病与血管性认知障碍的早期诊断与干预。" },
     affHead: { en: "Affiliation", zh: "所属机构" },
-    affBody: { en: "Xuanwu Hospital, Capital Medical University<br>Chinese Institute for Brain Research, Beijing", zh: "首都医科大学宣武医院<br>北京脑科学与类脑研究所" },
+    affiliations: [
+      { en: "Xuanwu Hospital, Capital Medical University", zh: "首都医科大学宣武医院",
+        url: { en: "https://www.xwhosp.com.cn/Html/News/Main/30547.html", zh: "https://www.xwhosp.com.cn/" } },
+      { en: "Chinese Institute for Brain Research, Beijing", zh: "北京脑科学与类脑研究所",
+        url: { en: "https://en.cibr.ac.cn/home", zh: "https://www.cibr.ac.cn/home" } }
+    ],
     contact: { en: "Contact", zh: "联系方式" },
     rights: { en: "All rights reserved.", zh: "版权所有。" },
   },
@@ -49,7 +54,9 @@ const UI = {
   },
   pub: {
     coFirst: { en: "Co-first author", zh: "共同第一作者" },
+    corresponding: { en: "Corresponding author", zh: "通讯作者" },
     coCorresponding: { en: "Co-corresponding author", zh: "共同通讯作者" },
+    correspondingNote: { en: "Corresponding author (shared if several authors are marked)", zh: "通讯作者（同篇多人标注时为共同通讯作者）" },
     note: {
       en: 'Showing selected high-impact publications. For the complete and up-to-date list, please visit Prof. Tang\'s <a href="https://scholar.google.com/citations?hl=en&user=0eZyhbcAAAAJ" target="_blank" rel="noopener">Google Scholar</a> profile.',
       zh: '完整及最新论著列表，请访问唐毅教授的 <a href="https://scholar.google.com/citations?hl=en&user=0eZyhbcAAAAJ" target="_blank" rel="noopener">Google Scholar</a> 主页。'
@@ -107,7 +114,8 @@ function renderChrome() {
     </div>
     <div>
       <h5>${t(UI.footer.affHead)}</h5>
-      <p style="font-size:14px;line-height:1.7">${t(UI.footer.affBody)}</p>
+      <p class="affiliations">${UI.footer.affiliations.map(org =>
+        `<a href="${esc(t(org.url))}" target="_blank" rel="noopener">${esc(t(org))}</a>`).join("<br>")}</p>
     </div>
     <div>
       <h5>${t(UI.footer.contact)}</h5>
@@ -247,14 +255,16 @@ function renderPeople() {
 /* ---------- PUBLICATIONS ---------- */
 function fmtCitation(p) {
   if (p.authors && p.authors.length) {
+    const corresponding = p.corresponding_positions ?? p.co_corresponding_positions ?? [];
     const authors = p.authors.map((name, index) => {
       const position = index + 1;
       let author = /^Tang Y/i.test(name) ? `<b>${esc(name)}</b>` : esc(name);
       if (p.co_first_positions?.includes(position)) {
         author += `<sup title="${t(UI.pub.coFirst)}">†</sup>`;
       }
-      if (p.co_corresponding_positions?.includes(position)) {
-        author += `<sup title="${t(UI.pub.coCorresponding)}">✉</sup>`;
+      if (corresponding.includes(position)) {
+        const label = corresponding.length > 1 ? UI.pub.coCorresponding : UI.pub.corresponding;
+        author += `<sup title="${t(label)}">✉</sup>`;
       }
       return author;
     }).join(", ");
@@ -279,7 +289,7 @@ function renderPublications() {
     if (p.doi) links.push(`<a href="https://doi.org/${p.doi.split("/").map(encodeURIComponent).join("/")}" target="_blank" rel="noopener">DOI</a>`);
     return `<div class="pub">${fmtCitation(p)}${links.length ? `<div class="links">${links.join("")}</div>` : ""}</div>`;
   }).join("");
-  $("#pub-legend").innerHTML = `<span>† ${t(UI.pub.coFirst)}</span><span>✉ ${t(UI.pub.coCorresponding)}</span>`;
+  $("#pub-legend").innerHTML = `<span>† ${t(UI.pub.coFirst)}</span><span>✉ ${t(UI.pub.correspondingNote)}</span>`;
 }
 
 /* ---------- JOIN ---------- */

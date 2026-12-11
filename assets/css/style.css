@@ -177,6 +177,8 @@ h3{color:var(--blue-d);font-size:20px;margin:26px 0 12px;}
 .footer .wrap{display:flex;flex-wrap:wrap;gap:30px;justify-content:space-between;}
 .footer h5{color:#fff;font-size:15px;margin-bottom:10px;}
 .footer a{color:#c5d6ea;}
+.footer .affiliations{font-size:14px;line-height:1.7;}
+.footer .affiliations a{text-decoration:underline;text-underline-offset:3px;}
 .footer .bottom{text-align:center;color:#8fb0d4;font-size:13px;margin-top:24px;border-top:1px solid rgba(255,255,255,.12);padding-top:18px;}
 
 /* ---- responsive ---- */
