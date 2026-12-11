@@ -56,7 +56,6 @@ const UI = {
     coFirst: { en: "Co-first author", zh: "共同第一作者" },
     corresponding: { en: "Corresponding author", zh: "通讯作者" },
     coCorresponding: { en: "Co-corresponding author", zh: "共同通讯作者" },
-    correspondingNote: { en: "Corresponding author (shared if several authors are marked)", zh: "通讯作者（同篇多人标注时为共同通讯作者）" },
     note: {
       en: 'Showing selected high-impact publications. For the complete and up-to-date list, please visit Prof. Tang\'s <a href="https://scholar.google.com/citations?hl=en&user=0eZyhbcAAAAJ" target="_blank" rel="noopener">Google Scholar</a> profile.',
       zh: '完整及最新论著列表，请访问唐毅教授的 <a href="https://scholar.google.com/citations?hl=en&user=0eZyhbcAAAAJ" target="_blank" rel="noopener">Google Scholar</a> 主页。'
@@ -289,7 +288,7 @@ function renderPublications() {
     if (p.doi) links.push(`<a href="https://doi.org/${p.doi.split("/").map(encodeURIComponent).join("/")}" target="_blank" rel="noopener">DOI</a>`);
     return `<div class="pub">${fmtCitation(p)}${links.length ? `<div class="links">${links.join("")}</div>` : ""}</div>`;
   }).join("");
-  $("#pub-legend").innerHTML = `<span>† ${t(UI.pub.coFirst)}</span><span>✉ ${t(UI.pub.correspondingNote)}</span>`;
+  $("#pub-legend").innerHTML = `<span>† ${t(UI.pub.coFirst)}</span><span>✉ ${t(UI.pub.corresponding)}</span>`;
 }
 
 /* ---------- JOIN ---------- */
